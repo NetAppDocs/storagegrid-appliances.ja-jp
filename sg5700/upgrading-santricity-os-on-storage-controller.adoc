@@ -15,7 +15,7 @@ summary: ストレージコントローラが最適に機能するようにす�
 
 を参照してください https://imt.netapp.com/matrix/#welcome["ネットアップの Interoperability Matrix Tool （ IMT ）"^] をクリックして、使用する必要があるバージョンを確認します。
 
-から新しいSANtricity OSソフトウェアファイルをダウンロードします https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab["ネットアップのダウンロード：StorageGRID アプライアンス"^]。
+新しい SANtricity OS Software ファイルを https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab["ネットアップのダウンロード：StorageGRID アプライアンス"^]からダウンロードします。アップグレードを行う前に、ダウンロードページに記載されているアップグレード情報を確認してください。一部の SANtricity OS バージョンでは、中間アップグレードまたは最小限の StorageGRID ホットフィックスが必要です。
 
 現在インストールされている SANtricity OS のバージョンに応じて、次のいずれかの手順を実行します。
 
