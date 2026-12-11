@@ -109,40 +109,5 @@ image::../media/sgf6112_two-slot-riser_guide-pin.png[2スロットライザー�
 ** https://docs.netapp.com/us-en/storagegrid/admin/kms-overview-of-kms-and-appliance-configuration.html#set-up-the-appliance["アプライアンスのノード暗号化を設定します"^]
 
 
-. アプライアンスにログインします。
-+
-.. 次のコマンドを入力します。 `ssh admin@_grid_node_IP_`
-.. に記載されているパスワードを入力します `Passwords.txt` ファイル。
-.. 次のコマンドを入力してrootに切り替えます。 `su -`
-.. に記載されているパスワードを入力します `Passwords.txt` ファイル。
-
-
-. アプライアンスのBMCネットワーク接続をリストアします。次の 2 つのオプションがあります。
-+
-** 静的IP、ネットマスク、およびゲートウェイを使用します
-** DHCPを使用して、IP、ネットマスク、およびゲートウェイを取得します
-+
-... 静的IP、ネットマスク、およびゲートウェイを使用するようにBMCの設定をリストアするには、次のコマンドを入力します。
-+
-`*run-host-command ipmitool lan set 1 ipsrc static*`
-
-+
-`*run-host-command ipmitool lan set 1 ipaddr _Appliance_IP_*`
-
-+
-`*run-host-command ipmitool lan set 1 netmask _Netmask_IP_*`
-
-+
-`*run-host-command ipmitool lan set 1 defgw ipaddr _Default_gateway_*`
-
-... DHCPを使用してIP、ネットマスク、およびゲートウェイを取得するようにBMCの設定を復元するには、次のコマンドを入力します。
-+
-`*run-host-command ipmitool lan set 1 ipsrc dhcp*`
-
-
-
-
-
-. BMCネットワーク接続をリストアしたら、BMCインターフェイスに接続して監査し、追加で適用したBMCのカスタム設定をリストアします。たとえば、SNMPトラップの送信先やEメール通知の設定を確認する必要があります。を参照してください link:../installconfig/configuring-bmc-interface.html["BMCインターフェイスの設定"]。
 . アプライアンスノードが Grid Manager に表示され、アラートが表示されていないことを確認します。
 
